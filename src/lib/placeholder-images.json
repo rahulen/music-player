@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "album-art-1",
+      "description": "abstract liquid",
+      "imageUrl": "https://images.unsplash.com/photo-1681548142764-981a8e1f0bc3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhYnN0cmFjdCUyMGxpcXVpZHxlbnwwfHx8fDE3NjEzOTU0NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract liquid"
+    },
+    {
+      "id": "album-art-2",
+      "description": "geometric pattern",
+      "imageUrl": "https://images.unsplash.com/photo-1605106702734-205df224ecce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxnZW9tZXRyaWMlMjBwYXR0ZXJufGVufDB8fHx8MTc2MTQwNzU4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "geometric pattern"
+    },
+    {
+      "id": "album-art-3",
+      "description": "synthwave landscape",
+      "imageUrl": "https://images.unsplash.com/photo-1642658228905-3672d6c64d9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3ludGh3YXZlJTIwbGFuZHNjYXBlfGVufDB8fHx8MTc2MTM2OTM1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "synthwave landscape"
+    },
+    {
+      "id": "album-art-4",
+      "description": "serene nature",
+      "imageUrl": "https://images.unsplash.com/photo-1709789244384-bc455ebf4c49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzZXJlbmUlMjBuYXR1cmV8ZW58MHx8fHwxNzYxNDgzMTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "serene nature"
+    },
+    {
+      "id": "album-art-5",
+      "description": "urban cityscape",
+      "imageUrl": "https://images.unsplash.com/photo-1649510550074-16195a0c6473?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx1cmJhbiUyMGNpdHlzY2FwZXxlbnwwfHx8fDE3NjEzOTk5NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "urban cityscape"
+    },
+    {
+      "id": "album-art-6",
+      "description": "minimalist shapes",
+      "imageUrl": "https://images.unsplash.com/photo-1678251542499-5a8a47d0b29c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWluaW1hbGlzdCUyMHNoYXBlc3xlbnwwfHx8fDE3NjE0ODMxNzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist shapes"
+    },
+    {
+      "id": "playlist-art-1",
+      "description": "chill vibes",
+      "imageUrl": "https://images.unsplash.com/photo-1754157782481-85f3a7686cc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaGlsbCUyMHZpYmVzfGVufDB8fHx8MTc2MTM5MTc3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chill vibes"
+    },
+    {
+      "id": "playlist-art-2",
+      "description": "workout energy",
+      "imageUrl": "https://images.unsplash.com/photo-1641971215382-63f41d02c1af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b3Jrb3V0JTIwZW5lcmd5fGVufDB8fHx8MTc2MTQ4MzE3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "workout energy"
+    },
+    {
+      "id": "playlist-art-3",
+      "description": "late night drive",
+      "imageUrl": "https://images.unsplash.com/photo-1525125007-e633b0ebe4e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYXRlJTIwbmlnaHR8ZW58MHx8fHwxNzYxNDgzMTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "late night"
+    },
+    {
+      "id": "playlist-art-4",
+      "description": "focus flow",
+      "imageUrl": "https://images.unsplash.com/photo-1614112678956-4bfcb20dbba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmb2N1cyUyMGZsb3d8ZW58MHx8fHwxNzYxNDgzMTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "focus flow"
+    },
+    {
+      "id": "playlist-art-5",
+      "description": "summer party",
+      "imageUrl": "https://images.unsplash.com/photo-1531669494349-268cb716a234?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdW1tZXIlMjBwYXJ0eXxlbnwwfHx8fDE3NjE0ODMxNzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "summer party"
+    },
+    {
+      "id": "playlist-art-6",
+      "description": "acoustic morning",
+      "imageUrl": "https://images.unsplash.com/photo-1653873739478-6fdcb7b6f13d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhY291c3RpYyUyMG1vcm5pbmd8ZW58MHx8fHwxNzYxNDgzMTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "acoustic morning"
+    },
+    {
+      "id": "ai-playlist-art",
+      "description": "neural network",
+      "imageUrl": "https://images.unsplash.com/photo-1655890006065-edefcd764af6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxuZXVyYWwlMjBuZXR3b3JrfGVufDB8fHx8MTc2MTQ1Mjg1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neural network"
+    }
+  ]
 }
